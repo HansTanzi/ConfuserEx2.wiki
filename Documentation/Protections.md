@@ -21,13 +21,13 @@ preset.
 Protections may have parameters for different behaviors. Currently, ConfuserEx 
 has the following built-in protections:
 
-[[Anti Debug Protection]]
-[[Anti Dump Protection]]
-[[Anti IL Dasm Protection]]
-[[Anti Tamper Protection]]
-[[Constants Protection]]
-[[Control Flow Protection]]
-[[Invalid Metadata Protection]]
-[[Name Protection]]
-[[Reference Proxy Protection]]
-[[Resources Protection]]
+- [[Anti Debug Protection]]
+- [[Anti Dump Protection]]
+- [[Anti IL Dasm Protection]]
+- [[Anti Tamper Protection]]
+- [[Constants Protection]]
+- [[Control Flow Protection]]
+- [[Invalid Metadata Protection]]
+- [[Name Protection]]
+- [[Reference Proxy Protection]]
+- [[Resources Protection]]
