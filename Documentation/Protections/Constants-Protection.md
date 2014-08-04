@@ -50,7 +50,7 @@ etc.)
 Array initializer (Those using RuntimeHelpers.InitializeArray)
 
 The value is case-insensitive. For example, a value of "SI" indicates non-empty 
-strings and initializers should be encoded. Default is "S".
+strings and initializers should be encoded. Default is "SI".
 
 __cfg__:
 This parameter is a boolean value whether decoding of constants are based on a 
