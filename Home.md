@@ -5,3 +5,4 @@ Here, you can find information about it.
 
 - [[Documentation]]
 - [[Working with Xamarin.Android]]
+- [[Working with WP8]]
