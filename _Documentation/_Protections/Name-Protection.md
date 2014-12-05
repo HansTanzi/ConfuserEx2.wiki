@@ -1,5 +1,5 @@
 ID: _rename_  
-Preset: Maximum
+Preset: Minimum
 
 This protection obfuscate the symbols' name so the decompiled source code can 
 neither be compiled nor read.
