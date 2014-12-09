@@ -2,5 +2,6 @@
 ---
 1. [[Introduction]]
 2. [[Settings]]
-3. [[Protections]]
-4. [[Packers]]
+3. [[Declarative Obfuscation]]
+4. [[Protections]]
+5. [[Packers]]
