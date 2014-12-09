@@ -61,3 +61,11 @@ namespace(string)
 -----------------
 This function returns `true` if the type being evaluated (or declaring type for type members) 
 has specified namespace.
+
+inherits(string)
+-----------------
+This function returns `true` if the type being evaluated inherits from the specified type.
+
+is-type(string)
+-----------------
+This function returns `true` if the type being evaluated is of the specified special types.
