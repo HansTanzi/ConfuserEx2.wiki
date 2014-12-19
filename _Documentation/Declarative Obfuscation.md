@@ -39,6 +39,7 @@ The following code snippet demostrates all syntax of declarative obfuscation Con
 
 [assembly: Obfuscation(Exclude = false, Feature = "namespace 'Test':-rename")]
 [assembly: Obfuscation(Exclude = false, Feature = "namespace 'LibraryA.Test' in module 'LibraryA.dll':+rename")]
+[assembly: Obfuscation(Exclude = false, Feature = "external module:LibraryB.dll")]
 namespace Test {
 
     [Obfuscation(Exclude = false, Feature = "constants")]
