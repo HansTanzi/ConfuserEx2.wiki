@@ -2,6 +2,10 @@ Since v0.4, ConfuserEx supports declarative obfuscation. You can use
 [System.Reflection.ObfuscationAttribute](http://msdn.microsoft.com/en-us/library/system.reflection.obfuscationattribute.aspx) 
 to instruct ConfuserEx how to protect your application.
 
+Currently, declarative obfuscation is only supported through the Command Line 
+Interface(Confuser.CLI.exe), by either passing the files to protect as 
+arguments, or simply drag-and-drop the files on Confuser.CLI.exe .
+
 Item Hierarchy
 --------------
 Internally, ConfuserEx will construct a hierarchy tree for different items in 
