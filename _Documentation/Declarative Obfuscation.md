@@ -35,7 +35,7 @@ The following code snippet demostrates all syntax of declarative obfuscation Con
 ```C#
 [assembly: Obfuscation(Exclude = false, Feature = "generate debug symbol: true")]
 [assembly: Obfuscation(Exclude = false, Feature = "random seed: Hello!")]
-[assembly: Obfuscation(Exclude = false, Feature = "strong name key:C:\key.pfx")]
+[assembly: Obfuscation(Exclude = false, Feature = "strong name key:C:\\key.pfx")]
 [assembly: Obfuscation(Exclude = false, Feature = "strong name key password:hunter2")]
 
 [assembly: Obfuscation(Exclude = false, Feature = "packer:compressor(key=dynamic)")]
