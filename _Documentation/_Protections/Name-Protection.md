@@ -30,11 +30,26 @@ ConfuserEx would rename symbols to decodable string.
 The obfuscated name mapping would be saved to output folder in the 
 file "symbols.map". 
 
+- _sequential_: 
+ConfuserEx would rename symbols to sequential string. 
+The obfuscated name mapping would be saved to output folder in the 
+file "symbols.map". 
+
+- _reversible_: 
+ConfuserEx would encrypt the symbols. 
+The obfuscated names could be decoded by providing the password used 
+in obfuscation. 
+
 - _debug_: 
 ConfuserEx would add an underscore before the symbols. 
 Not intended for production use.
 
 Default is _unicode_.
+
+__password__: 
+This parameter is a string value, indicates the password ConfuserEx should use 
+to encrypt the symbol names when reversible mode is used. Only effective on modules. 
+Default is null.
 
 __renameArgs__: 
 This parameter is a boolean value, indicates whether ConfuserEx should remove 
@@ -52,4 +67,9 @@ Default is `false`.
 __renPublic__: 
 This parameter is a boolean value, indicates whether ConfuserEx should rename 
 the symbols even if the item is visible outside the assembly. 
+Default is `false`.
+
+__renPdb__: 
+This parameter is a boolean value, indicates whether ConfuserEx should rename 
+the variable names and the file names in PDB. 
 Default is `false`.

@@ -20,3 +20,8 @@ ConfuserEx would use dynamically generated algorithms to derive the decryption
 key.
 
 Default is _normal_.
+
+__compat__: 
+This parameter is a boolean value, indicates whether ConfuserEx should use 
+compatibility mode that works with Mono. 
+Default is `false`.
