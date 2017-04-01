@@ -73,3 +73,7 @@ __renPdb__:
 This parameter is a boolean value, indicates whether ConfuserEx should rename 
 the variable names and the file names in PDB. 
 Default is `false`.
+
+__renXaml__:
+This parameter is a boolean value, indicates whether ConfuserEx should rename 
+the XAML file name. Default is `true`.
