@@ -21,7 +21,7 @@ ConfuserEx would inserts jumps in methods to produce traditional spaghetti code.
 Default is _switch_.
 
 __predicate__: 
-This parameter define how ConfuserEx store the state variable is __type__ is 
+This parameter define how ConfuserEx store the state variable if __type__ is 
 set to _switch_. Supported values are:
 
 - _normal_: 
