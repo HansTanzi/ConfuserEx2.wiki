@@ -27,9 +27,8 @@ compatibility mode that works with Mono.
 Default is `false`.
 
 Example:
-  </rule>
-    <packer id="compressor">
-        <argument name="main" value="<module name>"/>
-        <argument name="key" value="normal"/>
-    </packer>
-    <module 
+`<packer id="compressor">`
+`<argument name="main" value="<module name>"/>`
+`<argument name="key" value="normal"/>`
+`</packer>`
+
