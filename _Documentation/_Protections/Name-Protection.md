@@ -55,6 +55,9 @@ __renameArgs__:
 This parameter is a boolean value, indicates whether ConfuserEx should remove 
 the name of methods' parameters. Default is `true`.
 
+__renEnum__:
+This parameter is a boolean value, indicates whether ConfuserEx should change the name of enum values. Default is `false`.
+
 __flatten__: 
 This parameter is a boolean value, indicates whether ConfuserEx should flatten 
 the types by removing the namespaces. Default is `true`.
