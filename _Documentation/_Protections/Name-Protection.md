@@ -8,40 +8,40 @@ Parameters
 ----------
 
 __mode__: 
-This parameter define the way Neo ConfuserEx renames symbols. Supported values are:
+This parameter define the way  ConfuserEx renames symbols. Supported values are:
 
 - _empty_: 
-Neo ConfuserEx would rename all symbols to a empty string.  
+ ConfuserEx would rename all symbols to a empty string.  
 **Expect many problems when using this mode.**
 
 - _unicode_:
-Neo ConfuserEx would rename symbols to Unicode unreadable characters.  
+ ConfuserEx would rename symbols to Unicode unreadable characters.  
 **Reflection may not work in this mode.**
 
 - _ascii_: 
-Neo ConfuserEx would rename symbols to readable ASCII characters.  
+ ConfuserEx would rename symbols to readable ASCII characters.  
 **Reflection may not work in this mode.**
 
 - _letters_: 
-Neo ConfuserEx would rename symbols to English letters. 
+ ConfuserEx would rename symbols to English letters. 
 
 - _decodable_: 
-Neo ConfuserEx would rename symbols to decodable string. 
+ ConfuserEx would rename symbols to decodable string. 
 The obfuscated name mapping would be saved to output folder in the 
 file "symbols.map". 
 
 - _sequential_: 
-Neo ConfuserEx would rename symbols to sequential string. 
+ ConfuserEx would rename symbols to sequential string. 
 The obfuscated name mapping would be saved to output folder in the 
 file "symbols.map". 
 
 - _reversible_: 
-Neo ConfuserEx would encrypt the symbols. 
+ ConfuserEx would encrypt the symbols. 
 The obfuscated names could be decoded by providing the password used 
 in obfuscation. 
 
 - _debug_: 
-Neo ConfuserEx would add an underscore before the symbols. 
+ ConfuserEx would add an underscore before the symbols. 
 Not intended for production use.
 
 Default is _unicode_.
