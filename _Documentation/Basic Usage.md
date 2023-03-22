@@ -3,7 +3,7 @@ ConfuserEx can be simple to use! Just follow the following few steps:
 1. Open ConfuserEx!
 2. Select the 'Project' tab
 3. Drag your files into the space
-![](./img/ConfuserEx-Projects.png)
+![ConfuserEx-Projects](https://foruda.gitee.com/images/1679488669921639714/ce6c7db6_1107360.png)
 4. Go to the 'Settings' tab
 5. Select '&lt;Global settings&gt;'  
    *ConfuserEx can have settings that applies to all files or just a single file.
